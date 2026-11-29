@@ -51,7 +51,7 @@ export const OnboardingWidget: React.FC<Props> = ({ onNavigate }) => {
                     {t(currentMission.descKey as any)}
                 </p>
 
-                <Button size="sm" variant="outline" className="bg-transparent text-white border-white hover:bg-white hover:text-ink flex items-center gap-2">
+                <Button size="sm" variant="outline" className="!bg-transparent !text-white !border-white hover:!bg-white hover:!text-ink flex items-center gap-2">
                     Start Mission <ArrowRight size={14} />
                 </Button>
             </div>

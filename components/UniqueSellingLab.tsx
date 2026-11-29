@@ -235,7 +235,7 @@ export const UniqueSellingLab: React.FC<Props> = ({ onBack, onNavigate }) => {
                             <div className="flex-1 flex flex-col items-center justify-center text-white p-4 text-center">
                                 <X size={32} className="mb-2 text-red-500" />
                                 <p className="text-sm">{cameraError}</p>
-                                <Button size="sm" onClick={() => startCamera()} className="mt-4 border-white text-white">Retry</Button>
+                                <Button size="sm" onClick={() => startCamera()} className="mt-4 !border-white !text-white">Retry</Button>
                             </div>
                         ) : capturedImage ? (
                             <div className="relative w-full h-full group">

@@ -74,7 +74,7 @@ export const Profile: React.FC<ProfileProps> = ({ onBack }) => {
                         <div className="absolute bottom-0 left-0 right-0 h-8 bg-gradient-to-t from-ink to-transparent"></div>
                     </div>
                     
-                    <Button size="sm" variant="outline" fullWidth className="mt-4 border-paper text-paper hover:bg-paper hover:text-ink">
+                    <Button size="sm" variant="outline" fullWidth className="mt-4 !bg-transparent !border-paper !text-paper hover:!bg-paper hover:!text-ink">
                         {t('viewStrategy')}
                     </Button>
                 </div>
@@ -155,7 +155,7 @@ export const Profile: React.FC<ProfileProps> = ({ onBack }) => {
             </div>
          </section>
          
-         <Button variant="outline" fullWidth className="text-red-600 border-red-200 hover:bg-red-50 hover:border-red-600 mt-4">
+         <Button variant="outline" fullWidth className="!text-red-600 !border-red-200 hover:!bg-red-50 hover:!border-red-600 mt-4">
             {t('logOut')}
          </Button>
       </div>
