@@ -12,11 +12,7 @@ A mobile-first AI command center for e-commerce marketers: daily brand actions, 
 **🔗 線上示範 Live demo：<https://cj-wang-sowork.github.io/ecommerce-ai-command-center/>**
 （示範站沒有設定 API key，可以瀏覽完整介面；AI 生成功能請在本機填入自己的 key）
 
-<p align="center">
-  <img src="docs/screenshot-home.png" width="260" alt="品牌戰情室">
-  <img src="docs/screenshot-post.png" width="260" alt="作品產製">
-  <img src="docs/screenshot-engage.png" width="260" alt="社群客情">
-</p>
+![品牌戰情室、作品產製、社群客情畫面](docs/screenshots.jpg)
 
 ## 功能模組
 
