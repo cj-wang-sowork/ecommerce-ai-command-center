@@ -1,0 +1,7 @@
+{
+  "name": "Ecommerce SoWork Go",
+  "description": "A mobile-first AI command center for e-commerce marketers. Features daily brand recommendations, quick content generation, campaign brainstorming, and social engagement tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
